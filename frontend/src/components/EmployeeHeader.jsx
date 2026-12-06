@@ -55,11 +55,6 @@ const EmployeeHeader = ({ user }) => {
                                 to="/"
                                 className="text-[#4500FF] font-bold text-xl"
                             >
-                                {/* <img
-                                    src="/images/mojoLogo.svg"
-                                    alt="mojo-pay logo"
-                                    className="w-32 h-6"
-                                /> */}
                                 Menniia HR
                             </Link>
                         </div>
